@@ -1,7 +1,8 @@
-import OrderForm from './components/OrderForm'
 import React from 'react'
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom'
-import TrackingDetails from './components/TrackingDetails'
+// import TrackingDetails from './components/TrackingDetails'
+import OrderForm from './components/orders/OrderForm'
+import OrderTracking from './components/trackingOrder/OrderTracking'
 
 const App = () => {
   return (
@@ -9,7 +10,7 @@ const App = () => {
       <Router>
         <Routes>
           <Route path="/" element={<OrderForm />} />
-          <Route path="/order-details" element={<TrackingDetails />} />
+          <Route path="/order-tracking" element={<OrderTracking />} />
         </Routes>
       </Router>
     </main>

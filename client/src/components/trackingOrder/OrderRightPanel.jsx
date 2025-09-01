@@ -2,10 +2,8 @@ import React, { useState } from 'react'
 import { FaSearch } from 'react-icons/fa'
 import ActiveOrders from './ActiveOrders'
 import PreviousOrders from './PreviousOrders'
-import SingleOrderDetail from './Orders/SingleOrderDetail'
-import SingleOrderTrackingHistory from './Orders/SingleOrderTrackingHistory'
 
-const RightPanel = () => {
+const OrderRightPanel = () => {
   const [activeTab, setActiveTab] = useState('previous')
 
   return (
@@ -55,4 +53,4 @@ const RightPanel = () => {
   )
 }
 
-export default RightPanel
+export default OrderRightPanel

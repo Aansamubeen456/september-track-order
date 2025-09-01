@@ -1,5 +1,5 @@
-import React from "react";
-import { Link } from "react-router-dom";
+import React from 'react'
+import { Link } from 'react-router-dom'
 
 const OrderHeading = () => {
   return (
@@ -10,12 +10,12 @@ const OrderHeading = () => {
       {/* Breadcrumb */}
       <nav className="text-sm text-gray-600 mb-6">
         <Link to="https://mmall.pk/">
-          <span className="hover:underline cursor-pointer">Home</span> /{" "}
+          <span className="hover:underline cursor-pointer">Home</span> /{' '}
         </Link>
         <span>Order Tracking</span>
       </nav>
     </>
-  );
-};
+  )
+}
 
-export default OrderHeading;
+export default OrderHeading
