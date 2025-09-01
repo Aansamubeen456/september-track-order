@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .courier-headings {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 0.75rem; /* You can adjust this */
+    line-height: 1.6;
+    text-transform: uppercase;
+    color: slategray;
+  }
+  .courier-text {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: normal;
+    font-size: 0.75rem; /* You can adjust this */
+    line-height: 1.5;
+    color: gray;
+  }
+}
